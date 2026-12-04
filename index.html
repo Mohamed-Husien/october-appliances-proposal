@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>العرض الفني والمالي | منظومة المتجر الإلكتروني وتطبيق الموبايل — 6 أكتوبر</title>
+  
+  <!-- Fonts: Cairo & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body {
+      font-family: 'Cairo', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+    
+    .font-latin {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* BiDi Isolation for Phone Numbers and LTR Code */
+    .bidi-isolate, bdi, [dir="ltr"] {
+      direction: ltr !important;
+      unicode-bidi: isolate !important;
+      display: inline-block !important;
+      text-align: left !important;
+    }
+
+    /* Uncopyable and Protected Content */
+    *, html, body {
+      -webkit-user-select: none !important;
+      -moz-user-select: none !important;
+      -ms-user-select: none !important;
+      user-select: none !important;
+    }
+
+    /* Clean Word Paper Container */
+    .word-sheet {
+      background: #ffffff;
+      box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+      border: 1px solid #e2e8f0;
+    }
+
+    /* Print settings for exact Word/PDF export */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 11pt;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .word-sheet {
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        max-width: 100% !important;
+      }
+      a {
+        text-decoration: none !important;
+        color: inherit !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="py-6 sm:py-12 px-3 sm:px-6 select-none" oncontextmenu="return false;" oncopy="return false;" oncut="return false;" ondragstart="return false;">
+
+  <!-- Global Fixed Watermark -->
+  <div class="fixed inset-0 flex items-center justify-center pointer-events-none select-none z-10 overflow-hidden">
+    <img src="assets/watermark.png" alt="LogicCraft Watermark" class="w-[280px] sm:w-[440px] object-contain opacity-[0.035] mix-blend-multiply">
+  </div>
+
+  <!-- Floating Action Bar (Top Left) -->
+  <div class="fixed top-4 left-4 z-50 flex items-center gap-2 no-print">
+    <a href="https://wa.me/201275566392?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%A7%D8%B7%D9%84%D8%B9%D9%86%D8%A7%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%81%D9%86%D9%8A%20%D9%88%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%20%D9%84%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%20%D9%88%D8%AD%D8%A7%D8%A8%D9%8A%D9%86%20%D9%86%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%84%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." 
+       target="_blank"
+       class="inline-flex items-center gap-2 bg-[#ea580c] hover:bg-[#c2410c] text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-lg transition transform hover:-translate-y-0.5">
+      <i data-lucide="message-circle" class="w-4 h-4"></i>
+      <span>دردش مع م. محمد على واتساب</span>
+    </a>
+  </div>
+
+  <!-- Document Paper Container -->
+  <main class="word-sheet relative overflow-hidden max-w-4xl mx-auto p-4 sm:p-8 md:p-12 rounded-2xl space-y-10">
+
+    <!-- Document Header / Letterhead -->
+    <header class="relative z-10 border-b-2 border-slate-900 pb-6 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-center gap-4">
+          <div class="p-1 bg-[#161922] rounded-2xl shadow-md border border-slate-700 shrink-0">
+            <img src="assets/logo.jpg" alt="LogicCraft Logo" class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl object-contain">
+          </div>
+          <div>
+            <div class="text-xs uppercase font-extrabold tracking-wider text-orange-600 flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-orange-600 inline-block"></span>
+              العرض الفني والمالي الرسمي — الشق البرمجي والتقني
+            </div>
+            <h1 class="text-xl sm:text-2xl lg:text-3xl font-black text-slate-900 mt-1">
+              منظومة المتجر الإلكتروني وتطبيق الموبايل والموقع التعريفي
+            </h1>
+            <div class="text-xs sm:text-sm font-semibold text-slate-600 mt-0.5 font-latin">
+              Custom E-Commerce Store, Flutter Mobile App & Corporate Portal (17 Brands)
+            </div>
+            <div class="text-xs text-slate-500 mt-1">
+              مُعد خصيصاً لشركة استيراد وتوريدات الأجهزة الكهربائية — مدينة 6 أكتوبر
+            </div>
+          </div>
+        </div>
+        <div class="text-right text-xs text-slate-600 space-y-1.5 shrink-0 bg-slate-50 sm:bg-transparent p-3 sm:p-0 rounded-xl border sm:border-0 border-slate-200">
+          <div><span class="text-slate-500 font-medium">رقم المرجع:</span> <span class="font-latin text-slate-900 font-bold" dir="ltr">OCT-APP-2026</span></div>
+          <div><span class="text-slate-500 font-medium">التاريخ:</span> <span class="text-slate-900 font-semibold">5 ديسمبر 2026</span></div>
+          <div><span class="text-slate-500 font-medium">الحالة:</span> <span class="text-emerald-700 font-bold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">جاهز للمراجعة والبدء</span></div>
+        </div>
+      </div>
+
+      <div class="pt-3 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
+        <div><strong>إعداد المهندس:</strong> م. محمد حسين — <span class="font-latin font-bold text-slate-900">LogicCraft</span> (مهندس برمجيات ومحاضر <span class="font-latin font-semibold">Flutter</span> في معهد <span class="font-latin font-semibold">ITI</span>)</div>
+        <div><strong>واتساب مباشر:</strong> <bdi dir="ltr" class="bidi-isolate font-latin text-slate-900 font-bold inline-block">+20 127 556 6392</bdi></div>
+      </div>
+    </header>
+
+    <!-- Section 1: Friendly Introduction -->
+    <section class="relative z-10 space-y-4">
+      <div class="flex items-center gap-2 text-slate-900 font-bold text-lg border-r-4 border-orange-600 pr-3">
+        <span>1. كلمة سريعة قبل الأرقام (إحنا فهمنا المطلوب إزاي)</span>
+      </div>
+      
+      <div class="p-5 bg-slate-50 border border-slate-200 rounded-2xl space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
+        <p>
+          السلام عليكم، بعد ما راجعنا تفاصيل المطلوب لشركتكم في 6 أكتوبر، حابين نكون واضحين معاكم من أول سطر؛ المشروع هنا مش مجرد موقع بيع عادي، <strong>إنتوا بتبنوا منظومة توزيع ومبيعات لـ 17 علامة تجارية بآلاف الأجهزة الكهربائية</strong>، وده محتاج برمجة خاصة وهندسة قاعدة بيانات تتحمل البحث والفلترة السريعة من غير ما الموقع أو التطبيق يهنج مع ضغط الزوار.
+        </p>
+        <p>
+          العرض ده مركز بالكامل على <strong>الشق البرمجي والتقني</strong> (المتجر الإلكتروني + لوحة التحكم المالية + تطبيق الموبايل Android &amp; iOS + الموقع التعريفي + أداة رفع الـ 5,000 لـ 6,000 منتج)، ومقسمين فيه كل بند بسعره ومدته الزمنية وشروط الدفع بوضوح عشان تقدر ترفعه للإدارة وتقارنه بأي عرض تاني.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 2: Critical Technical Points -->
+    <section class="relative z-10 space-y-4">
+      <div class="flex items-center gap-2 text-slate-900 font-bold text-lg border-r-4 border-orange-600 pr-3">
+        <span>2. أهم 4 نقط فنية في المشروع وإزاي بنحلها صح</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+        
+        <!-- Pillar 1 -->
+        <div class="p-4 bg-white rounded-xl border border-slate-200 shadow-sm space-y-2">
+          <div class="flex items-center gap-2 text-orange-700 font-bold">
+            <i data-lucide="layers" class="w-5 h-5 shrink-0"></i>
+            <span>1. حجم المنتجات والفلترة (17 شركة وآلاف الأجهزة)</span>
+          </div>
+          <p class="text-slate-600 leading-relaxed text-xs">
+            <strong>النقطة المهمة:</strong> ذُكر في الطلب 2,000–5,000 منتج لكل شركة ثم 5,000–6,000 منتج إجمالاً في الرفع. التسعير هنا مبني على <strong>5,000 – 6,000 منتج إجمالاً</strong>.
+          </p>
+          <div class="p-2.5 bg-orange-50/70 border border-orange-100 rounded-lg text-xs text-orange-950">
+            <strong>طريقة التنفيذ:</strong> بنجهز قاعدة بيانات علائقية مفهرسة (`Indexed Search`) تخلي الفلترة بين الـ 17 شركة والأقسام والأسعار ترد في أجزاء من الثانية، وجاهزة للتوسع لو العدد زاد لعشرات الآلاف مستقبلاً.
+          </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="p-4 bg-white rounded-xl border border-slate-200 shadow-sm space-y-2">
+          <div class="flex items-center gap-2 text-orange-700 font-bold">
+            <i data-lucide="upload-cloud" class="w-5 h-5 shrink-0"></i>
+            <span>2. رفع 5,000 – 6,000 منتج بأداة ذكية بدل اليدوي</span>
+          </div>
+          <p class="text-slate-600 leading-relaxed text-xs">
+            <strong>المشكلة الشائعة:</strong> إدخال 6,000 منتج باليد بياخد شهور، تكلفته بتكون عالية جداً، ونسبة الغلط في الأسعار والصور بتكون كبيرة.
+          </p>
+          <div class="p-2.5 bg-orange-50/70 border border-orange-100 rounded-lg text-xs text-orange-950">
+            <strong>طريقة التنفيذ:</strong> بنبرمج أداة رفع مجمّع (`Bulk Excel/CSV Importer`) تربط الاسم والسعر والقسم والشركة بالصورة عن طريق كود المنتج (`SKU`)، وتسمح بتحديث أسعار آلاف المنتجات بضغطة زر في أي وقت.
+          </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="p-4 bg-white rounded-xl border border-slate-200 shadow-sm space-y-2">
+          <div class="flex items-center gap-2 text-orange-700 font-bold">
+            <i data-lucide="receipt" class="w-5 h-5 shrink-0"></i>
+            <span>3. لوحة التحكم المالية، الخصومات، والدفع والشحن</span>
+          </div>
+          <p class="text-slate-600 leading-relaxed text-xs">
+            <strong>المطلوب:</strong> متابعة دقيقة للطلبات والمالية، خصومات تلقائية على منتجات محددة، فواتير للعملاء، وإيميل وواتساب بكل طلب.
+          </p>
+          <div class="p-2.5 bg-orange-50/70 border border-orange-100 rounded-lg text-xs text-orange-950">
+            <strong>طريقة التنفيذ:</strong> لوحة تحكم خارجية منفصلة بصلاحيات، حساب عميل يعرض طلباته وفواتيره، ربط بوابات الدفع (Paymob / فوري) وشركات الشحن (Bosta / Aramex)، وإرسال إيميل تلقائي بتفاصيل الطلب الكاملة فور إتمامه.
+          </div>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="p-4 bg-white rounded-xl border border-slate-200 shadow-sm space-y-2">
+          <div class="flex items-center gap-2 text-orange-700 font-bold">
+            <i data-lucide="smartphone" class="w-5 h-5 shrink-0"></i>
+            <span>4. تطبيق موبايل Native Flutter مربوط لحظياً</span>
+          </div>
+          <p class="text-slate-600 leading-relaxed text-xs">
+            <strong>المطلوب:</strong> تطبيق Android و iOS يعرض كل منتجات المتجر والـ 17 شركة، الدفع، الشحن، الفواتير، والواتساب.
+          </p>
+          <div class="p-2.5 bg-orange-50/70 border border-orange-100 rounded-lg text-xs text-orange-950">
+            <strong>طريقة التنفيذ:</strong> بنبني التطبيق بـ Flutter (مش مجرد صفحة ويب متغلفة WebView) عشان يكون سريع وسلس على الموبايل، ومربوط لحظياً بنفس قاعدة البيانات ولوحة التحكم بدون أي إدخال مزدوج.
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 3: Infrastructure & Cost Saving -->
+    <section class="relative z-10 space-y-4">
+      <div class="flex items-center gap-2 text-slate-900 font-bold text-lg border-r-4 border-orange-600 pr-3">
+        <span>3. البنية التحتية وإزاي بنوفر عليكم في المصاريف الشهرية</span>
+      </div>
+
+      <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+        مع وجود 6,000 منتج بصورهم وفيديوهات الموقع التعريفي، اختيار السيرفر والتخزين الغلط بيضاعف الفاتورة الشهرية. دي التولز اللي بنعتمدها عشان الأداء يفضل سريع والتكلفة الشهرية تفضل في المينيمم:
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+        
+        <div class="p-4 bg-orange-50/50 border-2 border-orange-400 rounded-xl space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-slate-900 flex items-center gap-1.5">
+              <i data-lucide="hard-drive" class="w-4 h-4 text-orange-600"></i>
+              تخزين الصور (Cloudflare R2)
+            </span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-orange-600 text-white">توفير 100%</span>
+          </div>
+          <p class="text-slate-700 leading-relaxed">
+            بدل Amazon S3 اللي بيحاسب بالدولار على كل تحميل صورة، بنستخدم <strong>Cloudflare R2</strong> (10GB مجاني + <strong>صفر رسوم Bandwidth للأبد</strong> مهما الزباين اتصفحت صور الـ 6,000 منتج).
+          </p>
+        </div>
+
+        <div class="p-4 bg-white border border-slate-200 rounded-xl space-y-2">
+          <div class="flex items-center gap-1.5 font-bold text-slate-900">
+            <i data-lucide="server" class="w-4 h-4 text-blue-600"></i>
+            الباك إند وقاعدة البيانات
+          </div>
+          <p class="text-slate-600 leading-relaxed">
+            بنشتغل على <strong>Supabase (PostgreSQL)</strong> أو <strong>VPS مخصص</strong> حسب اختياركم، والاثنين أسرع وأأمن بكتير من الاستضافات المشتركة اللي بتقع وقت ضغط الإعلانات.
+          </p>
+        </div>
+
+        <div class="p-4 bg-white border border-slate-200 rounded-xl space-y-2">
+          <div class="flex items-center gap-1.5 font-bold text-slate-900">
+            <i data-lucide="message-square" class="w-4 h-4 text-emerald-600"></i>
+            الواتساب وإيميلات الطلبات
+          </div>
+          <p class="text-slate-600 leading-relaxed">
+            الربط المباشر بـ <strong>wa.me</strong> مجاني 100% بدون اشتراكات Meta الشهرية، ومعاه إرسال إيميل أوتوماتيك من السيرفر ببيانات العميل والطلب كامل للإدارة.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 4: Itemized Pricing & Timeline (Ranges) -->
+    <section class="relative z-10 space-y-5">
+      <div class="flex items-center justify-between gap-2 border-r-4 border-orange-600 pr-3">
+        <h2 class="text-slate-900 font-black text-lg sm:text-xl">
+          4. عرض السعر المفصّل ومدة التنفيذ (لكل بند على حدة)
+        </h2>
+        <span class="text-[11px] font-bold px-3 py-1 rounded-full bg-orange-100 text-orange-900 border border-orange-200 shrink-0 whitespace-nowrap">
+          برمجة خاصة 100%
+        </span>
+      </div>
+
+      <!-- Itemized Cards / Table -->
+      <div class="overflow-hidden border border-slate-200 rounded-2xl shadow-sm bg-white">
+        <div class="overflow-x-auto">
+          <table class="w-full text-right border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-slate-900 text-white text-xs">
+                <th class="p-3.5 font-bold">البند</th>
+                <th class="p-3.5 font-bold">نطاق العمل والتفاصيل المشمولة</th>
+                <th class="p-3.5 font-bold whitespace-nowrap">مدة التنفيذ</th>
+                <th class="p-3.5 font-bold whitespace-nowrap">التكلفة المتوقعة</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 text-slate-700">
+              
+              <!-- Item 1: Web Store + Dashboard -->
+              <tr class="hover:bg-orange-50/30 transition">
+                <td class="p-4 align-top font-bold text-slate-900 whitespace-nowrap">
+                  1. المتجر الإلكتروني<br>
+                  <span class="text-xs font-semibold text-orange-700">+ لوحة التحكم المالية</span>
+                </td>
+                <td class="p-4 align-top text-xs leading-relaxed">
+                  برمجة خاصة كاملة، لغتين (عربي/إنجليزي)، 17 صفحة مستقلة للشركات، فلترة متقدمة على كل المنتجات، خصومات تلقائية على منتجات محددة، تسجيل العملاء وعرض طلباتهم وفواتيرهم، ربط الدفع الإلكتروني وشركات الشحن، تواصل واتساب، إيميل تلقائي بطلب العميل وبياناته كاملة، ولوحة تحكم خارجية للطلبات والمالية.
+                </td>
+                <td class="p-4 align-top font-semibold text-slate-900 whitespace-nowrap">
+                  6 – 8 أسابيع
+                </td>
+                <td class="p-4 align-top font-black text-orange-700 whitespace-nowrap font-latin text-sm sm:text-base" dir="ltr">
+                  $1,000 – $1,200
+                </td>
+              </tr>
+
+              <!-- Item 2: Mobile App -->
+              <tr class="hover:bg-orange-50/30 transition">
+                <td class="p-4 align-top font-bold text-slate-900 whitespace-nowrap">
+                  2. تطبيق الموبايل<br>
+                  <span class="text-xs font-semibold text-orange-700">(Android &amp; iOS)</span>
+                </td>
+                <td class="p-4 align-top text-xs leading-relaxed">
+                  تطبيق Flutter Native يعرض كل منتجات المتجر وصفحة لكل شركة من الـ 17، بحث وفلترة سريعة، دفع إلكتروني وشحن، تواصل واتساب، إيميل بطلب العميل، حساب للعميل وفواتيره، ومربوط لحظياً مع نفس لوحة تحكم المتجر.
+                </td>
+                <td class="p-4 align-top font-semibold text-slate-900 whitespace-nowrap">
+                  5 – 6 أسابيع<br>
+                  <span class="text-[10px] text-slate-500 font-normal">(بالتوازي مع المتجر)</span>
+                </td>
+                <td class="p-4 align-top font-black text-orange-700 whitespace-nowrap font-latin text-sm sm:text-base" dir="ltr">
+                  $1,200 – $1,400
+                </td>
+              </tr>
+
+              <!-- Item 3: Corporate Intro Website -->
+              <tr class="hover:bg-orange-50/30 transition">
+                <td class="p-4 align-top font-bold text-slate-900 whitespace-nowrap">
+                  3. الموقع التعريفي<br>
+                  <span class="text-xs font-semibold text-slate-500">للشركة والفروع</span>
+                </td>
+                <td class="p-4 align-top text-xs leading-relaxed">
+                  موقع ببرمجة خاصة يعرض وصف الشركة والـ 17 شركة المتعامل معها، مواقع الفروع على الخريطة، فيديوهات تعريفية، وتصميم متجاوب بالكامل مع الموبايل. <em>(يُفضل ربطه على نفس دومين المتجر لتقوية محركات البحث SEO).</em>
+                </td>
+                <td class="p-4 align-top font-semibold text-slate-900 whitespace-nowrap">
+                  1 – 2 أسبوع
+                </td>
+                <td class="p-4 align-top font-black text-orange-700 whitespace-nowrap font-latin text-sm sm:text-base" dir="ltr">
+                  $200
+                </td>
+              </tr>
+
+              <!-- Item 4: Bulk Product Upload -->
+              <tr class="hover:bg-orange-50/30 transition">
+                <td class="p-4 align-top font-bold text-slate-900 whitespace-nowrap">
+                  4. أداة الرفع المجمّع<br>
+                  <span class="text-xs font-semibold text-slate-500">+ رفع 5,000–6,000 منتج</span>
+                </td>
+                <td class="p-4 align-top text-xs leading-relaxed">
+                  بناء أداة استيراد مجمّعة (Bulk Import) ورفع الـ 5,000 لـ 6,000 منتج بالاسم والسعر والقسم والصورة على الموقع والتطبيق معاً. <em>(بشرط استلام شيت Excel بالبيانات وفولدرات الصور مرتبة بكود المنتج SKU).</em>
+                </td>
+                <td class="p-4 align-top font-semibold text-slate-900 whitespace-nowrap">
+                  1 أسبوع
+                </td>
+                <td class="p-4 align-top font-black text-orange-700 whitespace-nowrap font-latin text-sm sm:text-base" dir="ltr">
+                  $250 – $300
+                </td>
+              </tr>
+
+              <!-- Total Row -->
+              <tr class="bg-orange-50/80 border-t-2 border-orange-400">
+                <td colspan="2" class="p-4 font-black text-slate-900 text-sm sm:text-base">
+                  إجمالي منظومة البرمجة والتنفيذ التقني بالكامل
+                  <span class="block text-[11px] font-medium text-slate-600 mt-0.5">شامل 3 شهور دعم فني وحل أعطال مجاناً بعد الإطلاق</span>
+                </td>
+                <td class="p-4 font-bold text-slate-900 whitespace-nowrap">
+                  8 – 10 أسابيع<br>
+                  <span class="text-[10px] text-slate-500 font-normal">تسليم متدرج</span>
+                </td>
+                <td class="p-4 font-black text-orange-700 whitespace-nowrap font-latin text-base sm:text-lg" dir="ltr">
+                  $2,650 – $3,100
+                </td>
+              </tr>
+
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Scope Clarification Note -->
+      <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-600 leading-relaxed space-y-1.5">
+        <div class="font-bold text-slate-900 flex items-center gap-1.5">
+          <i data-lucide="info" class="w-4 h-4 text-orange-600 shrink-0"></i>
+          ملاحظات توضيحية مهمة بخصوص التكلفة والنطاق:
+        </div>
+        <ul class="list-disc list-inside space-y-1 pr-1">
+          <li>العرض ده يخص <strong>البرمجة والتنفيذ التقني فقط</strong> (غير شامل بنود التصوير الميداني للمنتجات أو إدارة صفحة فيسبوك والحملات الإعلانية، ولو حابين نرشح لكم شركاء متخصصين فيهم تحت أمركم).</li>
+          <li>تكاليف الدومين، السيرفر/الاستضافة، وحسابات المطورين (<span class="font-latin">Google Play $25</span> لمرة واحدة و <span class="font-latin">Apple Developer $99</span> سنوياً) بتكون باسم الشركة مباشرة لضمان ملكيتها الكاملة.</li>
+          <li>يتم تثبيت السعر النهائي بدقة جوه الرينج بمجرد مكالمة 10 دقايق نأكد فيها عدد المنتجات الفعلي وشركة الشحن وبوابة الدفع المختارة.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section 5: Payment Terms, Guarantees & Previous Work -->
+    <section class="relative z-10 space-y-4">
+      <div class="flex items-center gap-2 text-slate-900 font-bold text-lg border-r-4 border-orange-600 pr-3">
+        <span>5. شروط الدفع، الضمان، وسابقة الأعمال</span>
+      </div>
+
+      <!-- Payment Terms -->
+      <div class="p-5 bg-white border border-slate-200 rounded-2xl shadow-sm space-y-3">
+        <div class="font-bold text-slate-900 text-sm flex items-center gap-2">
+          <i data-lucide="wallet" class="w-4 h-4 text-orange-600"></i>
+          شروط الدفع المقترحة (مربوطة بمراحل التسليم):
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+          <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl text-center space-y-1">
+            <div class="font-black text-orange-600 text-base font-latin">30%</div>
+            <div class="font-bold text-slate-900">دفعة تعاقد</div>
+            <div class="text-[11px] text-slate-500">لبدء التحليل والـ UI/UX</div>
+          </div>
+          <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl text-center space-y-1">
+            <div class="font-black text-orange-600 text-base font-latin">30%</div>
+            <div class="font-bold text-slate-900">تسليم الويب</div>
+            <div class="text-[11px] text-slate-500">المتجر واللوحة والتعريفي</div>
+          </div>
+          <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl text-center space-y-1">
+            <div class="font-black text-orange-600 text-base font-latin">30%</div>
+            <div class="font-bold text-slate-900">تسليم التطبيق</div>
+            <div class="text-[11px] text-slate-500">الموبايل والدفع والرفع</div>
+          </div>
+          <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl text-center space-y-1">
+            <div class="font-black text-emerald-600 text-base font-latin">10%</div>
+            <div class="font-bold text-slate-900">الإطلاق النهائي</div>
+            <div class="text-[11px] text-slate-500">النشر على المتاجر</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Guarantees Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+        <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
+          <div class="font-bold text-slate-900 flex items-center gap-2">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600"></i>
+            السورس كود ملككم 100%
+          </div>
+          <p class="text-slate-600 leading-relaxed">
+            بنسلم الشركة السورس كود بالكامل للمتجر والتطبيق وقاعدة البيانات بدون أي احتكار أو قيود تطوير مستقبلاً.
+          </p>
+        </div>
+
+        <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
+          <div class="font-bold text-slate-900 flex items-center gap-2">
+            <i data-lucide="shield-check" class="w-4 h-4 text-orange-600"></i>
+            3 شهور دعم فني مجاناً
+          </div>
+          <p class="text-slate-600 leading-relaxed">
+            متابعة مستمرة وحل أي أعطال تقنية لمدة 3 شهور بعد الإطلاق، مع إمكانية التعاقد على صيانة شهرية اختيارية بعدها.
+          </p>
+        </div>
+
+        <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
+          <div class="font-bold text-slate-900 flex items-center gap-2">
+            <i data-lucide="award" class="w-4 h-4 text-blue-600"></i>
+            سابقة الأعمال والخبرة
+          </div>
+          <p class="text-slate-600 leading-relaxed">
+            خبرة عملية في بناء متاجر وتطبيقات توصيل وتجارة إلكترونية في مصر والسعودية، ومحاضر Flutter في معهد ITI.
+          </p>
+        </div>
+      </div>
+
+      <!-- Final Friendly CTA -->
+      <div class="p-5 bg-gradient-to-r from-orange-50 to-amber-50 border-2 border-orange-400 rounded-2xl space-y-3 text-xs sm:text-sm text-slate-800 leading-relaxed shadow-sm">
+        <div class="flex items-center gap-2 font-black text-orange-950 text-sm">
+          <i data-lucide="handshake" class="w-5 h-5 text-orange-600"></i>
+          الخطوة الجاية ونماذج الأعمال:
+        </div>
+        <p class="text-xs sm:text-sm text-slate-700">
+          لو العرض مناسب لتوجه الشركة، ابعتلنا رسالة على الواتساب نشارككم فوراً <strong>روابط نماذج الأعمال الحية (متاجر وتطبيقات شغالة بالفعل)</strong>، ونعمل مكالمة سريعة 10 دقايق نثبت فيها التفاصيل ونبدأ شغل علطول إن شاء الله.
+        </p>
+        <div class="pt-1">
+          <a href="https://wa.me/201275566392?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85.%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%A7%D8%B7%D9%84%D8%B9%D9%86%D8%A7%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D8%B1%D8%B6%20%D9%88%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%D9%8A%D9%86%20%D9%86%D8%B4%D9%88%D9%81%20%D9%86%D9%85%D8%A7%D8%B0%D8%AC%20%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82%D8%A9%20%D9%88%D9%86%D8%AD%D8%AF%D8%AF%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9." 
+             target="_blank"
+             class="inline-flex items-center gap-2 bg-orange-600 hover:bg-orange-700 text-white font-bold text-xs px-5 py-2.5 rounded-xl shadow transition transform hover:-translate-y-0.5">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>اطلب نماذج الأعمال وابدأ التنسيق على واتساب</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Document Footer -->
+    <footer class="relative z-10 border-t-2 border-slate-900 pt-6 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-slate-600">
+        <div>
+          <div class="font-bold text-slate-900 text-sm">م. محمد حسين — LogicCraft</div>
+          <div>استشاري تطوير التطبيقات والحلول السحابية</div>
+          <div>البريد الإلكتروني: <span class="font-latin text-slate-900 font-semibold" dir="ltr">mohamedelsayedhussien@gmail.com</span></div>
+        </div>
+        <div class="text-right">
+          <div class="font-bold text-slate-900">للتواصل المباشر عبر WhatsApp:</div>
+          <a href="https://wa.me/201275566392" target="_blank" class="font-latin font-bold text-orange-600 hover:text-orange-700 text-sm inline-block mt-0.5" dir="ltr">
+            <bdi dir="ltr" class="bidi-isolate">+20 127 556 6392</bdi>
+          </a>
+        </div>
+      </div>
+
+      <div class="text-center text-[11px] text-slate-400 pt-3 border-t border-slate-200 font-latin">
+        © 2026 LogicCraft &amp; Eng. Mohamed Hussien. All Rights Reserved.
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Prevent inspection & copy shortcuts
+    document.addEventListener('keydown', function (e) {
+      if (
+        e.keyCode == 123 ||
+        (e.ctrlKey && e.shiftKey && (e.keyCode == 73 || e.keyCode == 67 || e.keyCode == 74)) ||
+        (e.ctrlKey && (e.keyCode == 85 || e.keyCode == 83 || e.keyCode == 67 || e.keyCode == 65 || e.keyCode == 80))
+      ) {
+        e.preventDefault();
+        return false;
+      }
+    });
+  </script>
+</body>
+</html>
